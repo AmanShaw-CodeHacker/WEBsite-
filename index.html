@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ethereal Voyager – AI-Powered Travel Platform</title>
+  <meta name="description" content="Ethereal Voyager: Your AI travel companion for personalized itineraries, traveler matching, real-time insights, and automated memory generation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-icon">✦</span>
+      <span class="brand-name">Ethereal Voyager</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#explore" class="nav-link active" data-page="explore">Explore</a></li>
+      <li><a href="#itineraries" class="nav-link" data-page="itineraries">Itineraries</a></li>
+      <li><a href="#matches" class="nav-link" data-page="matches">Matches</a></li>
+      <li><a href="#memories" class="nav-link" data-page="memories">Memories</a></li>
+    </ul>
+    <div class="nav-actions">
+      <div class="search-bar" id="searchBar">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="globalSearch" placeholder="Search the globe…" autocomplete="off" />
+        <div class="search-results" id="searchResults"></div>
+      </div>
+      <button class="nav-icon-btn" id="aiBtn" title="AI Assistant">✦</button>
+      <button class="nav-icon-btn" id="notifBtn" title="Notifications">🔔<span class="notif-badge">3</span></button>
+      <button class="nav-icon-btn avatar-btn" id="profileBtn" title="Profile">AV</button>
+    </div>
+    <button class="hamburger" id="hamburger">☰</button>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="heroSection">
+    <div class="hero-bg">
+      <img src="assets/images/hero_background_1779358480144.png" alt="Ethereal travel destinations" class="hero-img" id="heroImg" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-badge pulse-glow">
+      <span class="badge-dot"></span> AI ENGINE ONLINE
+    </div>
+    <div class="hero-content">
+      <h1 class="hero-title">
+        Your World,<br />
+        <em>Artificially Perfected</em>
+      </h1>
+      <p class="hero-subtitle">
+        The world's first sentient travel concierge. We blend global data with your soul to craft journeys that define a new era of exploration.
+      </p>
+      <div class="hero-cta">
+        <button class="btn-primary" id="startJourneyBtn">✦ START NEW JOURNEY</button>
+        <button class="btn-ghost" id="exploreDestBtn">EXPLORE DESTINATIONS</button>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ── STATS BAR ── -->
+  <div class="stats-bar">
+    <div class="stat-item">
+      <span class="stat-num" data-target="2.4">0</span><span class="stat-unit">M+</span>
+      <span class="stat-label">Journeys Planned</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="186">0</span><span class="stat-unit"></span>
+      <span class="stat-label">Countries Covered</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="98">0</span><span class="stat-unit">%</span>
+      <span class="stat-label">Satisfaction Rate</span>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <span class="stat-num" data-target="450">0</span><span class="stat-unit">K+</span>
+      <span class="stat-label">Memories Created</span>
+    </div>
+  </div>
+
+  <!-- ── MAIN CONTENT ── -->
+  <main class="main-content">
+
+    <!-- AI Curated Section -->
+    <section class="ai-curated-section" id="explore">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">AI-Curated for You</h2>
+          <p class="section-subtitle">Based on your previous explorations of high-contrast landscapes and cultural immersion</p>
+        </div>
+        <a href="#" class="view-all-link" id="viewAllRec">VIEW ALL RECOMMENDATIONS →</a>
+      </div>
+      <div class="cards-grid" id="curatedGrid">
+        <!-- Injected by JS -->
+      </div>
+    </section>
+
+    <!-- Trending Section -->
+    <section class="trending-section">
+      <h2 class="section-title center-title">Trending Experiences</h2>
+      <div class="title-underline"></div>
+      <div class="trending-layout">
+        <div class="trending-image-wrap">
+          <img src="assets/images/krabi_trending_1779358531603.png" alt="Hidden Shores of Krabi" class="trending-img" />
+          <div class="trending-img-badge">#1 THIS WEEK</div>
+        </div>
+        <div class="trending-info">
+          <div class="trending-tags">
+            <span class="tag tag-offgrid">#OFFGRID</span>
+            <span class="tag tag-coastal">#COASTAL</span>
+          </div>
+          <h3 class="trending-title">The Hidden Shores of Krabi</h3>
+          <p class="trending-desc">A curated escape where turquoise waters meet limestone giants. Our AI concierge identifies the exact tidal windows for secluded access to Maya's secret coves, ensuring your experience remains untainted by the crowd.</p>
+          <div class="trending-features">
+            <div class="feature-row">
+              <span class="feature-icon">🌅</span>
+              <div>
+                <span class="feature-name">Golden Hour Precision</span>
+                <span class="feature-detail">Optimal lighting alerts for your memories</span>
+              </div>
+            </div>
+            <div class="feature-row">
+              <span class="feature-icon">🗺️</span>
+              <div>
+                <span class="feature-name">Gastronomic Mapping</span>
+                <span class="feature-detail">Secret local vendors curated by 1,200+ explorers</span>
+              </div>
+            </div>
+            <div class="feature-row">
+              <span class="feature-icon">🤝</span>
+              <div>
+                <span class="feature-name">Traveler Sync</span>
+                <span class="feature-detail">4 compatible soul matches found for this trip</span>
+              </div>
+            </div>
+          </div>
+          <button class="btn-primary trending-btn" id="planKrabiBtn">✦ PLAN THIS JOURNEY</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinations Grid -->
+    <section class="destinations-section" id="destinations">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Top Destinations</h2>
+          <p class="section-subtitle">Handpicked by our AI across 186 countries</p>
+        </div>
+        <div class="dest-filters" id="destFilters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="beach">Beach</button>
+          <button class="filter-btn" data-filter="culture">Culture</button>
+          <button class="filter-btn" data-filter="adventure">Adventure</button>
+          <button class="filter-btn" data-filter="nature">Nature</button>
+        </div>
+      </div>
+      <div class="dest-grid" id="destGrid">
+        <!-- Injected by JS -->
+      </div>
+    </section>
+
+    <!-- AI Features Section -->
+    <section class="features-section" id="features">
+      <div class="features-bg-glow"></div>
+      <h2 class="section-title center-title">Why Ethereal Voyager?</h2>
+      <div class="title-underline"></div>
+      <p class="features-intro">Four pillars of intelligence working in harmony to create your perfect journey</p>
+      <div class="features-grid">
+        <div class="feature-card" data-delay="0">
+          <div class="feature-card-icon">🧠</div>
+          <h3 class="feature-card-title">Smart Itinerary Planning</h3>
+          <p class="feature-card-desc">Our AI analyzes 200+ data points — weather patterns, crowd density, local events, and your personality profile — to build an itinerary that fits like a glove.</p>
+          <ul class="feature-list">
+            <li>Real-time optimization</li>
+            <li>Dynamic rescheduling</li>
+            <li>Budget intelligence</li>
+          </ul>
+        </div>
+        <div class="feature-card" data-delay="100">
+          <div class="feature-card-icon">🤝</div>
+          <h3 class="feature-card-title">Traveler Matching</h3>
+          <p class="feature-card-desc">Connect with soul-compatible travelers based on personality, travel style, budget, and destination overlap — your tribe awaits.</p>
+          <ul class="feature-list">
+            <li>96-point compatibility score</li>
+            <li>Shared journey planning</li>
+            <li>In-trip group coordination</li>
+          </ul>
+        </div>
+        <div class="feature-card" data-delay="200">
+          <div class="feature-card-icon">📡</div>
+          <h3 class="feature-card-title">Real-Time Travel Insights</h3>
+          <p class="feature-card-desc">Live alerts on safety, weather shifts, local tips, hidden gems, and secret spots — all surfaced exactly when you need them.</p>
+          <ul class="feature-list">
+            <li>Safety score monitoring</li>
+            <li>Hyper-local recommendations</li>
+            <li>Crowd prediction engine</li>
+          </ul>
+        </div>
+        <div class="feature-card" data-delay="300">
+          <div class="feature-card-icon">✨</div>
+          <h3 class="feature-card-title">Memory Generation</h3>
+          <p class="feature-card-desc">Every trip auto-generates a cinematic travel diary — AI-curated photos, stories, and highlights compiled into a beautiful memory capsule.</p>
+          <ul class="feature-list">
+            <li>Auto photo curation</li>
+            <li>AI-written travel stories</li>
+            <li>Shareable memory reels</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Traveler Matches Section -->
+    <section class="matches-section" id="matches">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Your Travel Matches</h2>
+          <p class="section-subtitle">Soul-compatible explorers ready to journey with you</p>
+        </div>
+        <a href="#" class="view-all-link" id="viewAllMatches">VIEW ALL MATCHES →</a>
+      </div>
+      <div class="matches-grid" id="matchesGrid">
+        <!-- Injected by JS -->
+      </div>
+    </section>
+
+    <!-- Memories Section -->
+    <section class="memories-section" id="memories">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Memory Capsules</h2>
+          <p class="section-subtitle">AI-generated travel stories from your past journeys</p>
+        </div>
+        <button class="btn-outline" id="createMemoryBtn">+ CREATE NEW MEMORY</button>
+      </div>
+      <div class="memories-grid" id="memoriesGrid">
+        <!-- Injected by JS -->
+      </div>
+    </section>
+
+    <!-- Itinerary Builder Section -->
+    <section class="builder-section" id="itineraries">
+      <div class="builder-card">
+        <div class="builder-left">
+          <span class="builder-badge">AI PLANNER</span>
+          <h2 class="builder-title">Build Your Perfect Journey</h2>
+          <p class="builder-desc">Tell our AI your dream destination, travel dates, and preferences — we'll craft a bespoke itinerary in seconds.</p>
+          <div class="builder-form" id="builderForm">
+            <div class="form-group">
+              <label class="form-label">Where do you want to go?</label>
+              <input type="text" class="form-input" id="destInput" placeholder="e.g. Kyoto, Japan" />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">From</label>
+                <input type="date" class="form-input" id="dateFrom" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">To</label>
+                <input type="date" class="form-input" id="dateTo" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Travel Style</label>
+              <div class="style-chips" id="styleChips">
+                <button class="chip" data-style="adventure">🏔️ Adventure</button>
+                <button class="chip active" data-style="cultural">🏛️ Cultural</button>
+                <button class="chip" data-style="relaxation">🌊 Relaxation</button>
+                <button class="chip" data-style="foodie">🍜 Foodie</button>
+                <button class="chip" data-style="luxury">💎 Luxury</button>
+                <button class="chip" data-style="budget">💰 Budget</button>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Budget Range (USD/day)</label>
+              <div class="range-wrap">
+                <input type="range" class="range-slider" id="budgetRange" min="50" max="1000" value="250" />
+                <span class="range-value" id="rangeValue">$250/day</span>
+              </div>
+            </div>
+            <button class="btn-primary full-width" id="generateItineraryBtn">✦ GENERATE AI ITINERARY</button>
+          </div>
+        </div>
+        <div class="builder-right" id="builderRight">
+          <div class="itinerary-preview" id="itineraryPreview">
+            <div class="preview-placeholder">
+              <div class="placeholder-icon">✦</div>
+              <p>Your AI-crafted itinerary will appear here</p>
+              <span>Fill in your preferences and hit Generate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+      <h2 class="section-title center-title">What Explorers Say</h2>
+      <div class="title-underline"></div>
+      <div class="testimonials-carousel" id="testimonialsCarousel">
+        <!-- Injected by JS -->
+      </div>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-section">
+      <div class="cta-glow"></div>
+      <div class="cta-content">
+        <h2 class="cta-title">Ready to Dream with Us?</h2>
+        <p class="cta-subtitle">Join 2.4 million explorers who've surrendered to the algorithm of wanderlust</p>
+        <button class="btn-primary cta-btn" id="joinBtn">✦ BEGIN YOUR JOURNEY</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand-col">
+        <div class="footer-brand">
+          <span class="brand-icon">✦</span> Ethereal Voyager
+        </div>
+        <p class="footer-tagline">Crafting the future of global exploration through the lens of architectural design and artificial intelligence.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-btn" aria-label="Instagram">◈</a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">VOYAGER PROGRAM</h4>
+        <ul class="footer-links">
+          <li><a href="#">Global Explorer Program</a></li>
+          <li><a href="#">Traveller Safety</a></li>
+          <li><a href="#">Elite Status Concierge</a></li>
+          <li><a href="#">AI-Dreaming Mode</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">LEGAL & CARE</h4>
+        <ul class="footer-links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Traveller Safety</a></li>
+          <li><a href="#">Sustainability Commitments</a></li>
+          <li><a href="#">Terms of Experience</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">STAY INFORMED</h4>
+        <p class="footer-newsletter-text">Join our weekly atlas of secret places</p>
+        <div class="newsletter-form">
+          <input type="email" id="newsletterEmail" class="newsletter-input" placeholder="explorer@ethereal.com" />
+          <button class="newsletter-btn" id="newsletterBtn">→</button>
+        </div>
+        <p class="footer-newsletter-note" id="newsletterNote"></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Ethereal Voyager. All rights reserved. Powered by Sentient AI.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Cookies</a>
+        <a href="#">Accessibility</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── AI CHAT WIDGET ── -->
+  <div class="ai-chat-widget" id="aiChatWidget">
+    <div class="chat-header">
+      <div class="chat-avatar">✦</div>
+      <div>
+        <div class="chat-name">MAYA</div>
+        <div class="chat-status">Your AI Concierge • Online</div>
+      </div>
+      <button class="chat-close" id="chatClose">✕</button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-msg ai-msg">
+        <span>Hello, explorer! 🌍 I'm Maya, your personal AI travel concierge. Where shall we dream today?</span>
+      </div>
+    </div>
+    <div class="chat-input-wrap">
+      <input type="text" class="chat-input" id="chatInput" placeholder="Ask me anything about your trip…" />
+      <button class="chat-send" id="chatSend">→</button>
+    </div>
+  </div>
+  <button class="ai-chat-trigger" id="aiChatTrigger">
+    <span class="trigger-icon">✦</span>
+    <span class="trigger-label">Ready to dream with you...</span>
+  </button>
+
+  <!-- ── MODALS ── -->
+  <!-- Journey Modal -->
+  <div class="modal-overlay" id="journeyModal">
+    <div class="modal">
+      <button class="modal-close" id="journeyModalClose">✕</button>
+      <div class="modal-header">
+        <span class="modal-badge">AI POWERED</span>
+        <h3 class="modal-title">Start Your New Journey</h3>
+        <p class="modal-subtitle">Let our AI dream up your perfect adventure</p>
+      </div>
+      <div class="modal-body">
+        <div class="mood-selector">
+          <h4>What's your travel mood?</h4>
+          <div class="mood-grid" id="moodGrid">
+            <button class="mood-btn" data-mood="adventure">🏔️<br/>Adventure</button>
+            <button class="mood-btn" data-mood="relax">🌊<br/>Unwind</button>
+            <button class="mood-btn active" data-mood="culture">🏛️<br/>Culture</button>
+            <button class="mood-btn" data-mood="romance">💑<br/>Romance</button>
+            <button class="mood-btn" data-mood="family">👨‍👩‍👧<br/>Family</button>
+            <button class="mood-btn" data-mood="solo">🧘<br/>Solo</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Dream Destination</label>
+          <input type="text" class="form-input" id="modalDestInput" placeholder="Or let AI surprise you…" />
+        </div>
+        <button class="btn-primary full-width" id="modalStartBtn">✦ LET THE AI DREAM</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Destination Detail Modal -->
+  <div class="modal-overlay" id="destModal">
+    <div class="modal modal-wide">
+      <button class="modal-close" id="destModalClose">✕</button>
+      <div id="destModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Notification Panel -->
+  <div class="notif-panel" id="notifPanel">
+    <div class="notif-header">
+      <h4>Notifications</h4>
+      <button class="notif-clear" id="notifClear">Clear all</button>
+    </div>
+    <div class="notif-list" id="notifList">
+      <!-- Injected by JS -->
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
